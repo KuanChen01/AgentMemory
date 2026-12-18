@@ -13,6 +13,15 @@ test('DeepSeek budgets disable paid reasoning without sending provider extension
   assert.deepEqual(llmBudgetOptions('https://api.deepseek.com/v1', 'deepseek-flash', 'observation', {}), {
     thinking: { type: 'disabled' },
   });
+  assert.deepEqual(llmBudgetOptions('https://ark.cn-beijing.volces.com/api/v3', 'deepseek-v4-1-flash-economy-261017', 'observation', {}), {
+    thinking: { type: 'disabled' },
+  });
+  assert.deepEqual(llmBudgetOptions('https://ark.cn-beijing.volces.com/api/v3', 'doubao-seed-2-1-pro-260915', 'query_rewrite', {}), {
+    max_tokens: 80,
+    thinking: { type: 'disabled' },
+  });
+  assert.deepEqual(llmBudgetOptions('https://ark.cn-beijing.volces.com/api/v3', 'doubao-seed-character-251128', 'observation', {}), {});
+  assert.deepEqual(llmBudgetOptions('https://ark.cn-beijing.volces.com.example/api/v3', 'deepseek-v4-1-flash-economy-261017', 'observation', {}), {});
   assert.deepEqual(llmBudgetOptions('http://localhost:11434/v1', 'local-model', 'observation', {}), {});
   assert.deepEqual(llmBudgetOptions('https://api.deepseek.com.example/v1', 'deepseek-flash', 'observation', {}), {});
   assert.equal('max_tokens' in llmBudgetOptions('https://api.deepseek.com/v1', 'deepseek-chat', 'daily_digest', {}), false);

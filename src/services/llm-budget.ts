@@ -27,12 +27,16 @@ export function llmBudgetOptions(apiUrl: string, model: string, task: LlmTask, e
   const max_tokens = task === 'observation' || task === 'daily_digest'
     ? (budget.outputBudgetEnabled ? (task === 'daily_digest' ? budget.digestMaxTokens : budget.observationMaxTokens) : undefined)
     : 80;
-  let officialDeepSeek = false;
-  try { officialDeepSeek = new URL(apiUrl).hostname === 'api.deepseek.com'; } catch { /* Invalid URL handled by caller. */ }
+  let host = '';
+  try { host = new URL(apiUrl).hostname.toLowerCase(); } catch { /* Invalid URL handled by caller. */ }
+  const officialDeepSeek = host === 'api.deepseek.com';
+  const volcengineArk = /^ark\.[a-z0-9-]+\.(?:volces\.com|bytepluses\.com)$/.test(host);
+  const disableThinking =
+    (officialDeepSeek && /^deepseek-(?:flash|chat|reasoner|v4-)/i.test(model)) ||
+    (volcengineArk && /^(?:deepseek-|doubao-seed-2-|doubao-seed-evolving|glm-5-|kimi-k3-)/i.test(model));
   return {
     ...(max_tokens === undefined ? {} : { max_tokens }),
-    ...(officialDeepSeek && /^deepseek-(?:flash|chat|reasoner|v4-)/i.test(model)
-      ? { thinking: { type: 'disabled' as const } } : {}),
+    ...(disableThinking ? { thinking: { type: 'disabled' as const } } : {}),
   };
 }
 
