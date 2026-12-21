@@ -4,7 +4,7 @@
 
 **Shared long-term memory for your AI coding agents. Local-first, zero effort.**
 
-[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](#license)
+[![License: ApacheNC-1.0](https://img.shields.io/badge/License-ApacheNC--1.0-red.svg)](#license)
 [![Node.js 22+](https://img.shields.io/badge/node-%E2%89%A522-brightgreen)](https://nodejs.org/)
 [![Platforms](https://img.shields.io/badge/platform-Windows%20primary%20%7C%20macOS%2FLinux%20lightly%20tested-lightgrey)](docs/Installation.md)
 ![Status: public beta](https://img.shields.io/badge/status-public%20beta-orange)
@@ -108,4 +108,8 @@ Hooks hand each tool event to a background worker, which summarizes it with your
 
 ## License
 
-Apache-2.0
+Licensed under the ApacheNC License, Version 1.0 (Apache-2.0 + No Anthropic). See [LICENSE](LICENSE).
+
+ApacheNC-1.0 grants the Apache License 2.0 terms to everyone **except Anthropic, PBC**. Anthropic, its affiliates, anyone acting on its behalf, and the crawlers, training pipelines, products and models it operates — including Claude, Claude Code and ClaudeBot — are not granted any rights to use, copy, modify, distribute, or train on this project.
+
+Versions released up to and including v2.2.4 were published under Apache-2.0 and remain under Apache-2.0.

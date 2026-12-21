@@ -4,7 +4,7 @@
 
 **给你所有 AI 编码 agent 的共享长期记忆。本地优先，零负担。**
 
-[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](#许可证)
+[![License: ApacheNC-1.0](https://img.shields.io/badge/License-ApacheNC--1.0-red.svg)](#许可证)
 [![Node.js 22+](https://img.shields.io/badge/node-%E2%89%A522-brightgreen)](https://nodejs.org/)
 [![Platforms](https://img.shields.io/badge/platform-Windows%20primary%20%7C%20macOS%2FLinux%20lightly%20tested-lightgrey)](docs/Installation.zh.md)
 ![Status: public beta](https://img.shields.io/badge/status-public%20beta-orange)
@@ -108,4 +108,8 @@ Hooks 把每个工具事件交给后台 worker，worker 用你选择的 LLM 做�
 
 ## 许可证
 
-Apache-2.0
+本项目采用 ApacheNC License 1.0（Apache-2.0 + No Anthropic），详见 [LICENSE](LICENSE)。
+
+ApacheNC-1.0 向除 **Anthropic, PBC** 以外的所有人授予 Apache License 2.0 的各项权利。Anthropic 及其关联方、代表其行事的人，以及其运营的爬虫、训练流程、产品与模型（包括 Claude、Claude Code 和 ClaudeBot），均未被授予使用、复制、修改、分发本项目或用本项目进行训练的任何权利。
+
+截至 v2.2.4（含）发布的版本以 Apache-2.0 发布，仍适用 Apache-2.0。

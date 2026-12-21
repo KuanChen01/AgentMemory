@@ -487,5 +487,5 @@ env = { AGENTMEM_AGENT_ID = "grok-build" }
 
 ---
 
-### 📄 开源协议
-Apache-2.0 License
+### 📄 许可证
+ApacheNC-1.0 License（Apache-2.0 + No Anthropic；见 [LICENSE](../LICENSE)）

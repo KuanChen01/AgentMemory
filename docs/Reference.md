@@ -488,7 +488,7 @@ If a smoke check fails, fix only issues directly related to `/admin`, runtime po
 ---
 
 ### 📄 License
-Apache-2.0 License
+ApacheNC-1.0 License (Apache-2.0 + No Anthropic; see [LICENSE](../LICENSE))
 
 ## Work memory and global review overview
 
